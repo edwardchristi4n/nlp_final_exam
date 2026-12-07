@@ -1,1 +1,7 @@
 .venv
+# Model besar tidak masuk Git. Versi resminya ada di Hugging Face Hub
+# (lihat models/KelpNLP_link_model.txt); notebook mengunduhnya otomatis.
+models/*/
+file_pendukung/*/_*/
+__pycache__/
+.ipynb_checkpoints/

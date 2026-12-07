@@ -1,0 +1,13 @@
+# Paket untuk deployment aplikasi Streamlit (server tanpa GPU, misalnya Streamlit Community Cloud).
+# Versi sama dengan requirements.txt utama, hanya torch memakai build CPU yang jauh lebih kecil.
+# Pilih Python 3.12 saat deploy.
+--extra-index-url https://download.pytorch.org/whl/cpu
+torch==2.15.0+cpu
+transformers==5.24.0
+tokenizers==0.23.3
+safetensors==0.8.0
+huggingface-hub==2.4.0
+numpy==2.5.5
+pandas==3.1.1
+streamlit==1.67.0
+plotly==7.1.0

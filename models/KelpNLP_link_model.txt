@@ -1,0 +1,23 @@
+KelpNLP - Link Model Terbaik (UAS PBA 2026/2027)
+=================================================
+File model tidak dimasukkan ke ZIP karena ukurannya besar (sekitar 0,9 GB).
+Penggantian dengan file berisi link sudah diizinkan oleh dosen pengampu
+
+1) Proyek A - Klasifikasi Multilabel (IndoBERTweet fine-tuned)
+   Link     : https://huggingface.co/gallienKrugger/KelpNLP-multilabel-indobertweet
+   Commit   : 9720b3e4399ee185ee293b43c53075c67e9efa07
+   SHA256 model.safetensors : b4cacd12d9ff6ea706587e34f1adaffc26213547dc474ea832d5a29703eb6969
+   Folder   : models/KelpNLP_best_multilabel_model/
+
+2) Proyek B - Named Entity Recognition (IndoBERT-p1 fine-tuned)
+   Link     : https://huggingface.co/gallienKrugger/KelpNLP-ner-indobert
+   Commit   : 875eada1906d81c5766dd65d94232eb1aed0502e
+   SHA256 model.safetensors : 00934ca9807ecc4ff27c9f41ac14c77505a0bca2b3a18807cfa0b5ee31014511
+   Folder   : models/KelpNLP_best_NER_model/
+
+Cara pakai
+----------
+Otomatis : jalankan notebook seperti biasa. Kalau folder model di atas kosong,
+           notebook mengunduh model dari commit tersebut dan mengecek SHA256-nya,
+           jadi model yang dipakai sama persis dengan yang dilaporkan.
+Manual   : unduh semua file dari link di atas ke folder yang tertulis.
