@@ -1,0 +1,43 @@
+KelpNLP - Proyek UAS Pemrosesan Bahasa Alami (PBA) Gasal 2026/2027
+Topik : Jenis Serangan Verbal dan Sasarannya pada Komentar Berita Polemik KPAI vs PB Djarum
+Kelas : A
+Kelompok : KelpNLP
+
+======================================================================
+ANGGOTA
+======================================================================
+1. Edward Christian Imanuel Tambunan   240712822
+2. Samuel Viva Gracia                  240712828
+3. Rhiquelshen Charolim                240712846
+
+======================================================================
+LINK
+======================================================================
+Repository GitHub   : https://github.com/edwardchristi4n/nlp_final_exam
+Deployment Streamlit: https://kelpnlp-app.streamlit.app/
+Cadangan Model (Drive): https://drive.google.com/drive/folders/1pZ1Vm4TU3y2Uqh7nr77uJ0i12OEETa7D
+Video demo          : [LINK VIDEO MENYUSUL]
+
+Model terbaik (tidak dimasukkan ke ZIP karena besar, sudah diizinkan dosen):
+- Multilabel (IndoBERTweet fine-tuned) : https://huggingface.co/gallienKrugger/KelpNLP-multilabel-indobertweet
+- NER (IndoBERT-p1 fine-tuned)          : https://huggingface.co/gallienKrugger/KelpNLP-ner-indobert
+- Cadangan Google Drive (kedua model)   : https://drive.google.com/drive/folders/1pZ1Vm4TU3y2Uqh7nr77uJ0i12OEETa7D?usp=sharing
+Commit dan SHA256 model: models/KelpNLP_link_model.txt
+
+Cara memasang model:
+- Otomatis: jalankan notebook atau aplikasi seperti biasa. Kalau folder models/ kosong,
+  model diunduh dari Hugging Face Hub (commit dikunci) lalu dicek SHA256-nya.
+- Manual dari Google Drive: buka link Drive, klik folder "models" > Download, lalu ekstrak
+  ZIP-nya di FOLDER UTAMA PROYEK (bukan di dalam models/), sehingga susunannya menjadi
+  models/KelpNLP_best_multilabel_model/ dan models/KelpNLP_best_NER_model/.
+  Sel "model terbaik" di notebook harus menampilkan
+  "(lokal) | sama dengan versi yang dilaporkan: True" untuk kedua model.
+
+======================================================================
+PEMBAGIAN TUGAS
+======================================================================
+
+Ringkasan kontribusi:
+- Edward Christian Imanuel Tambunan : [..]%
+- Samuel Viva Gracia                : [..]%
+- Rhiquelshen Charolim              : [..]%

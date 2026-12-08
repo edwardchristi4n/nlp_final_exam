@@ -1,7 +1,7 @@
 KelpNLP - Link Model Terbaik (UAS PBA 2026/2027)
 =================================================
 File model tidak dimasukkan ke ZIP karena ukurannya besar (sekitar 0,9 GB).
-Penggantian dengan file berisi link sudah diizinkan oleh dosen pengampu
+Penggantian dengan file berisi link sudah diizinkan oleh dosen pengampu.
 
 1) Proyek A - Klasifikasi Multilabel (IndoBERTweet fine-tuned)
    Link     : https://huggingface.co/gallienKrugger/KelpNLP-multilabel-indobertweet
@@ -15,9 +15,13 @@ Penggantian dengan file berisi link sudah diizinkan oleh dosen pengampu
    SHA256 model.safetensors : 00934ca9807ecc4ff27c9f41ac14c77505a0bca2b3a18807cfa0b5ee31014511
    Folder   : models/KelpNLP_best_NER_model/
 
+3) Cadangan Google Drive (kedua model)
+   Link     : https://drive.google.com/drive/folders/1pZ1Vm4TU3y2Uqh7nr77uJ0i12OEETa7D?usp=sharing
+
 Cara pakai
 ----------
 Otomatis : jalankan notebook seperti biasa. Kalau folder model di atas kosong,
            notebook mengunduh model dari commit tersebut dan mengecek SHA256-nya,
            jadi model yang dipakai sama persis dengan yang dilaporkan.
-Manual   : unduh semua file dari link di atas ke folder yang tertulis.
+Manual   : unduh semua file dari link di atas lalu pastikan ada folder models => lalu taruh kedua folder model di dalam folder "models/",
+           pastikan model yang ditaruh di folder adalah KelpNLP_best_multilabel_model dan KelpNLP_best_NER_model namanya juga harus sama persis dan memuat file model.safetensors dan tokenizer serta config.json.
