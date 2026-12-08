@@ -1,0 +1,5 @@
+# Jangan ubah akhir baris (LF <-> CRLF) file data dan hasil eksperimen.
+# Notebook mengecek SHA256 file gold dan split, jadi byte-nya harus sama persis
+# di semua komputer (termasuk Windows dengan core.autocrlf=true).
+dataset/** -text
+file_pendukung/** -text
