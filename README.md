@@ -55,6 +55,7 @@ python -m venv .venv
 .venv\Scripts\activate
 pip install -r requirements.txt
 ```
+Apabila error pada instalasi venv jalankan: Set-ExecutionPolicy -Scope Process -ExecutionPolicy Bypass 
 
 `requirements.txt` memakai torch versi CUDA 13.2. Untuk komputer tanpa GPU NVIDIA, pakai `pip install -r streamlit/requirements.txt` (torch CPU). Itu cukup untuk aplikasi dan evaluasi notebook, tetapi training ulang IndoBERT akan sangat lambat.
 
