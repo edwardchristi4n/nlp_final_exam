@@ -38,6 +38,6 @@ PEMBAGIAN TUGAS
 ======================================================================
 
 Ringkasan kontribusi:
-- Edward Christian Imanuel Tambunan : [..]%
-- Samuel Viva Gracia                : [..]%
-- Rhiquelshen Charolim              : [..]%
+- Edward Christian Imanuel Tambunan : Membangun model multilabel dan NER, dan notebook EDA serta implementasi streamlit
+- Samuel Viva Gracia                : Membuat laporan hasil eksperimen beserta export code_pdf, serta manajemen referensi, dan editing video
+- Rhiquelshen Charolim              : Membantu membangun EDA, serta membantu membuat laporan hasil eksperimen, dan manajemen referensi
