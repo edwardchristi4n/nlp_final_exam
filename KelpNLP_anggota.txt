@@ -16,7 +16,7 @@ LINK
 Repository GitHub   : https://github.com/edwardchristi4n/nlp_final_exam
 Deployment Streamlit: https://kelpnlp-app.streamlit.app/
 Cadangan Model (Drive): https://drive.google.com/drive/folders/1pZ1Vm4TU3y2Uqh7nr77uJ0i12OEETa7D
-Video demo          : [LINK VIDEO MENYUSUL]
+Video demo          : https://drive.google.com/file/d/1-o2sZb_g0TtjwlKy6CgvAARiIbOcHWwO/view?usp=drive_link
 
 Model terbaik (tidak dimasukkan ke ZIP karena besar, sudah diizinkan dosen):
 - Multilabel (IndoBERTweet fine-tuned) : https://huggingface.co/gallienKrugger/KelpNLP-multilabel-indobertweet
